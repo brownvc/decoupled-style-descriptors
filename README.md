@@ -155,6 +155,8 @@ These terms cover only BRUSH, models trained on it, and data derived from it. Yo
 Anyone wanting to use BRUSH for commercial purposes should contact [Prof. James Tompkin](https://jamestompkin.com).
 If you publish materials based on this database, we request that you please include a reference to our paper.
 
+**What this allows.** For example: personal, art, and hobby projects; class and student projects; academic research; and free, open-source apps, plugins and distributions (such as note-taking apps) that ship a model trained on BRUSH, as long as the model itself is released under non-commercial terms. Commercial use includes selling a product or service that uses BRUSH or a model trained on it, and building either into a company's product or service.
+
 ```
 @inproceedings{kotani2020generating,
   title={Generating Handwriting via Decoupled Style Descriptors},
