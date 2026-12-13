@@ -148,7 +148,7 @@ The BRUSH dataset can be downloaded from
 
 ## Terms of Use
 
-The BRUSH dataset may only be used for non-commercial research purposes.
+The BRUSH dataset may only be used for non-commercial purposes.
 Any model trained on BRUSH, in whole or in part, must also be non-commercial: you may openly share such models and their weights, or other work derived from BRUSH, only under terms that prohibit commercial use (for example, CC BY-NC 4.0).
 Derived works may not be released under licences that permit commercial use, such as MIT, Apache 2.0, BSD or CC BY.
 These terms cover only BRUSH, models trained on it, and data derived from it. You may license the rest of your project, such as your own training or inference code, however you like.
