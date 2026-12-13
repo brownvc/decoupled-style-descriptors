@@ -49,6 +49,6 @@ service that uses BRUSH or a model trained on it, and building either
 into a company's product or service.
 
 For any commercial use, please contact Prof. James Tompkin
-(https://jamestompkin.com). If you publish work that uses BRUSH, please
-cite: Kotani, Tellex and Tompkin, "Generating Handwriting via Decoupled
-Style Descriptors", ECCV 2020.
+(https://jamestompkin.com). If you publish work that uses BRUSH, please cite our work
+(Kotani, Tellex and Tompkin, "Generating Handwriting via Decoupled
+Style Descriptors", ECCV 2020) and include a reference to this repository.
